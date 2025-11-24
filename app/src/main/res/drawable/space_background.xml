@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo espacial procedural para cuando no hay textura real -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo base: negro espacial -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="800dp"
+                android:startColor="#0a0a15"
+                android:centerColor="#050510"
+                android:endColor="#000005"
+                android:centerX="0.3"
+                android:centerY="0.7" />
+        </shape>
+    </item>
+    <!-- Nebulosa púrpura -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="400dp"
+                android:startColor="#15102080"
+                android:endColor="#00000000"
+                android:centerX="0.2"
+                android:centerY="0.3" />
+        </shape>
+    </item>
+    <!-- Nebulosa azul -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="350dp"
+                android:startColor="#10153060"
+                android:endColor="#00000000"
+                android:centerX="0.8"
+                android:centerY="0.6" />
+        </shape>
+    </item>
+    <!-- Nebulosa rosa -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="300dp"
+                android:startColor="#20101540"
+                android:endColor="#00000000"
+                android:centerX="0.5"
+                android:centerY="0.8" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#0f0f1a</color>
+    <color name="primary">#1a1a2e</color>
+    <color name="accent">#e94560</color>
+    <color name="glow_blue">#4361ee</color>
+    <color name="glow_purple">#7209b7</color>
+    <color name="star_white">#f8f9fa</color>
+</resources>

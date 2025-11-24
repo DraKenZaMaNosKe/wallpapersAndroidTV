@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Black Hole Glow TV</string>
+    <string name="scene_universe">Universo</string>
+    <string name="scene_blackhole">Agujero Negro</string>
+    <string name="scene_earth">Tierra</string>
+    <string name="press_to_start">Presiona OK para iniciar</string>
+    <string name="loading">Cargando...</string>
+</resources>

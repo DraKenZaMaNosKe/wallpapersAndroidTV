@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nul)",
+      "Bash(copy \"D:\\Orbix\\blackholeglow\\gradlew\" \"D:\\Orbix\\blackholeglow4TV\\gradlew\")",
+      "Bash(copy:*)",
+      "Bash(cmd /c \"copy D:\\Orbix\\blackholeglow\\gradlew D:\\Orbix\\blackholeglow4TV\\gradlew && copy D:\\Orbix\\blackholeglow\\gradlew.bat D:\\Orbix\\blackholeglow4TV\\gradlew.bat\")",
+      "Bash(cmd /c:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(gradlew.bat assembleDebug:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
