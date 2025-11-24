@@ -7,7 +7,9 @@
       "Bash(cmd /c \"copy D:\\Orbix\\blackholeglow\\gradlew D:\\Orbix\\blackholeglow4TV\\gradlew && copy D:\\Orbix\\blackholeglow\\gradlew.bat D:\\Orbix\\blackholeglow4TV\\gradlew.bat\")",
       "Bash(cmd /c:*)",
       "Bash(powershell -Command:*)",
-      "Bash(gradlew.bat assembleDebug:*)"
+      "Bash(gradlew.bat assembleDebug:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []

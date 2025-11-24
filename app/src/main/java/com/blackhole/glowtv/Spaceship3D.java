@@ -24,7 +24,7 @@ public class Spaceship3D implements SceneObject, CameraAware {
     private static final String TAG = "Spaceship3D";
 
     private final Context context;
-    private final TextureLoader textureLoader;
+    private final TextureManager textureManager;
 
     // Buffers del modelo
     private FloatBuffer vertexBuffer;
@@ -121,10 +121,10 @@ public class Spaceship3D implements SceneObject, CameraAware {
     /**
      * Constructor
      */
-    public Spaceship3D(Context context, TextureLoader textureLoader,
+    public Spaceship3D(Context context, TextureManager textureManager,
                        float x, float y, float z, float scale) {
         this.context = context;
-        this.textureLoader = textureLoader;
+        this.textureManager = textureManager;
         this.x = x;
         this.y = y;
         this.z = z;
@@ -282,7 +282,7 @@ public class Spaceship3D implements SceneObject, CameraAware {
                 "forerunnercentralplates", "drawable", context.getPackageName());
 
         if (textureResId != 0) {
-            textureId = textureLoader.getTexture(textureResId);
+            textureId = textureManager.getTexture(textureResId);
             Log.d(TAG, "✓ Textura cargada: forerunnercentralplates (ID=" + textureId + ")");
         } else {
             Log.e(TAG, "❌ Textura no encontrada: forerunnercentralplates");
@@ -689,6 +689,19 @@ public class Spaceship3D implements SceneObject, CameraAware {
         this.maxSpeed = speed * 2.0f;
         this.currentSpeed = speed;
         Log.d(TAG, "🛸 Exploración configurada: safeDistance=" + safeDistance + ", speed=" + speed);
+    }
+
+    /**
+     * 📐 Establecer límites de movimiento para la nave
+     */
+    public void setMovementLimits(float minX, float maxX, float minY, float maxY, float minZ, float maxZ) {
+        this.minX = minX;
+        this.maxX = maxX;
+        this.minY = minY;
+        this.maxY = maxY;
+        this.minZ = minZ;
+        this.maxZ = maxZ;
+        Log.d(TAG, "📐 Límites de movimiento: X[" + minX + "," + maxX + "] Y[" + minY + "," + maxY + "] Z[" + minZ + "," + maxZ + "]");
     }
 
     @Override

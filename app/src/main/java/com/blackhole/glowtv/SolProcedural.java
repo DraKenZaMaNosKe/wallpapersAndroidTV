@@ -50,8 +50,18 @@ public class SolProcedural extends BaseShaderProgram implements SceneObject, Cam
     private float time = 0f;
 
     public SolProcedural(Context context, TextureManager textureManager) {
+        this(context, textureManager, 0f, 0f, 0f, 1.5f);
+    }
+
+    public SolProcedural(Context context, TextureManager textureManager,
+                         float x, float y, float z, float scale) {
         // Usar el mismo shader de lava que SolRealista
         super(context, "shaders/sol_vertex.glsl", "shaders/sol_lava_fragment.glsl");
+
+        this.posX = x;
+        this.posY = y;
+        this.posZ = z;
+        this.scale = scale;
 
         Log.d(TAG, "═══════════════════════════════════════════════");
         Log.d(TAG, "☀️ Creando Sol PROCEDURAL (optimizado)");
@@ -126,7 +136,7 @@ public class SolProcedural extends BaseShaderProgram implements SceneObject, Cam
 
         // Enviar uniforms
         setTime(time);
-        setMvpAndResolution(mvpMatrix, SceneRenderer.screenWidth, SceneRenderer.screenHeight);
+        setMvpAndResolution(mvpMatrix, TVSceneRenderer.screenWidth, TVSceneRenderer.screenHeight);
 
         // Configurar textura
         GLES20.glActiveTexture(GLES20.GL_TEXTURE0);

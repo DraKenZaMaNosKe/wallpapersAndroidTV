@@ -420,7 +420,7 @@ public class Planeta extends BaseShaderProgram implements SceneObject, CameraAwa
         camera.computeMvp(model, mvp);
 
         // Enviar MVP al shader
-        setMvpAndResolution(mvp, SceneRenderer.screenWidth, SceneRenderer.screenHeight);
+        setMvpAndResolution(mvp, TVSceneRenderer.screenWidth, TVSceneRenderer.screenHeight);
 
         // Configurar textura
         GLES20.glActiveTexture(GLES20.GL_TEXTURE0);

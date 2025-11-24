@@ -54,6 +54,15 @@ public class EarthShield implements SceneObject, CameraAware {
     private int currentImpactIndex = 0;
 
     /**
+     * Constructor simplificado del EarthShield (para TV)
+     * @param context Contexto de Android
+     * @param scale Radio del escudo (ligeramente mayor que la Tierra)
+     */
+    public EarthShield(Context context, float scale) {
+        this(context, null, 0f, 0f, 0f, scale);
+    }
+
+    /**
      * Constructor del EarthShield
      * @param x Posición X (centro de la Tierra)
      * @param y Posición Y (centro de la Tierra)
@@ -64,7 +73,8 @@ public class EarthShield implements SceneObject, CameraAware {
                        float x, float y, float z, float scale) {
         this.position = new float[]{x, y, z};
         this.scale = scale;
-        this.textureId = textureManager.getTexture(R.drawable.fondo_transparente);
+        this.textureId = textureManager != null ?
+            textureManager.getTexture(R.drawable.fondo_transparente) : 0;
 
         // Inicializar arrays de impactos
         for (int i = 0; i < MAX_IMPACTS; i++) {
